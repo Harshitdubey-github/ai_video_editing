@@ -1,0 +1,20 @@
+# Video files (too large for GitHub)
+*.mp4
+*.mov
+*.avi
+*.webm
+
+# Node modules
+node_modules/
+
+# Build output
+hr-ai-video/out/
+hr-ai-video/node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
